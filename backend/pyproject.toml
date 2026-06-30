@@ -1,0 +1,30 @@
+[project]
+name = "sql-context-lens-backend"
+version = "0.1.0"
+description = "Schema-aware Text-to-SQL debugger API"
+readme = "README.md"
+authors = [
+    { name = "Jong-woo Kim", email = "jongwoo315@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.116.0",
+    "pydantic>=2.11.0",
+    "uvicorn>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+    "pytest>=8.4.0",
+]
+
+[project.scripts]
+sql-context-lens-backend = "sql_context_lens_backend.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

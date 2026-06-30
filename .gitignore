@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+frontend/dist/
+backend/.venv/
+backend/.python-version
